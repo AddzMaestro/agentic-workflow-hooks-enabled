@@ -1,0 +1,60 @@
+{
+  "title": "Add Image Upload to Todo Tasks",
+  "steps": [
+    {
+      "id": "1",
+      "title": "Add image_url column to database schema",
+      "status": "DONE"
+    },
+    {
+      "id": "2",
+      "title": "Install multer middleware for file uploads",
+      "status": "DONE"
+    },
+    {
+      "id": "3",
+      "title": "Create uploads directory structure",
+      "status": "DONE"
+    },
+    {
+      "id": "4",
+      "title": "Add image upload API endpoints to backend",
+      "status": "DONE"
+    },
+    {
+      "id": "5",
+      "title": "Update backend API to support image URLs in tasks",
+      "status": "DONE"
+    },
+    {
+      "id": "6",
+      "title": "Add image upload UI to frontend form",
+      "status": "DONE"
+    },
+    {
+      "id": "7",
+      "title": "Display uploaded images in task list",
+      "status": "DONE"
+    },
+    {
+      "id": "8",
+      "title": "Add functionality to remove images from tasks",
+      "status": "DONE"
+    },
+    {
+      "id": "9",
+      "title": "Write unit tests for image upload functionality",
+      "status": "DONE"
+    },
+    {
+      "id": "10",
+      "title": "Add Playwright e2e tests for image upload feature",
+      "status": "DONE"
+    },
+    {
+      "id": "11",
+      "title": "Run all tests and ensure they pass",
+      "status": "DONE"
+    }
+  ]
+}
